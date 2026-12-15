@@ -23,6 +23,7 @@ Ask these in order. Wait for each answer and skip anything already answered:
 2. How much experience do you have, and what proof can you show? (clients, numbers, before/after, employers, stories)
 3. Your business model: service, coaching/consulting, product/info product, SaaS, or job seeker → freelancer?
 4. Goal for the next 90 days: followers, leads, first client, more clients, a launch, or a job?
+   If they want both a job and clients, ask which comes first, then use "Job and clients at the same time" in `references/foundations.md`.
 5. Current LinkedIn followers and connections, and posts per week right now
 6. Do you have an offer yet? (what, who, price) Do you have an email list or newsletter?
 7. Hours per week you can give LinkedIn, honestly

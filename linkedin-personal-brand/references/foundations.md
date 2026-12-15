@@ -63,6 +63,14 @@ Positioning = **point of view + proof**. Proof only has to be **believable, spec
 - **Old credentials still count.** Mention them about once a month (Timo Armoo coached by Lara, V19).
 - **A new niche needs fresh proof.** Experience doesn't transfer automatically (Lara Acosta, V35).
 
+### Proof you're not allowed to share (employer data, NDAs, client confidentiality)
+`[General advice]` Never publish confidential numbers, screens, client names or internal documents, even anonymised, if a contract or employer policy forbids it. You can still show expertise:
+- **Describe the problem, the process and the decision**, not the data: "Signup support tickets dropped sharply after we cut the form to 3 fields."
+- **Use qualitative outcomes in the user's own words.** Never turn them into invented percentages.
+- **Separate public credentials from private results.** Role, years and the type of work are usually fine; check before naming employers if unsure.
+- **Make new, shareable proof:** teardowns of public products, your own side projects, free-work testimonials (Lara Acosta, V13, V30), and solving the problem inside the post (V10).
+- **Ask the employer or client for permission** to share a specific result, and keep the written OK.
+
 ## 5. Business-model notes
 | Model | What the videos say |
 |---|---|
@@ -73,6 +81,19 @@ Positioning = **point of view + proof**. Proof only has to be **believable, spec
 | Job seeker → freelancer | A personal brand is career insurance: build it before you need it. Document your current experience. Show your work instead of describing it (Lara Acosta, V22; Jasmin Alić, V50) |
 
 `[General advice]` Job seekers turning freelance: start with a positioning statement built around the skill employers paid you for. Use past employers as proof (with no confidential details). Run Lara Acosta's free-work loop to earn the first freelance testimonials.
+
+### Job and clients at the same time
+What the videos say:
+- A personal brand is **career insurance**: build it before you need it (Lara Acosta, V22; Jasmin Alić, V50).
+- **Show your experience instead of describing it.** Your content becomes the application (Lara Acosta, V22).
+- **Write the headline for your goal** (Chris Donnelly, V45) and **change the profile to match your current goal** (Josh Sanders, V49).
+
+`[General advice]` How to handle both:
+1. **Pick one primary goal for the next 90 days.** The headline, banner and Featured serve that goal only.
+2. **Position around the skill and the problem you solve**, not the employment type. "I fix SaaS onboarding flows" works for a hiring manager and a client. "Open to work" in the headline or a freelance price list in the banner only works for one of them.
+3. **If clients come first:** freelance positioning on the profile; use the recruiters-only job setting (see `profile.md`) for the job search.
+4. **If a job comes first:** outcome-focused headline for your target role; mention freelance projects in Experience as proof of current work.
+5. **Same content either way.** Teaching posts, teardowns and stories about the work help with both audiences.
 
 ## 6. Output for this stage
 - 3 positioning statement options (one per template)

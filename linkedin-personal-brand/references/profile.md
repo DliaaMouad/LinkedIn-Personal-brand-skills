@@ -90,6 +90,14 @@ Common ground: **no viral posts in Featured. Put at least one free item and one 
 - A media item under your current role that leads to the offer (Chris Donnelly, V46, e.g., a "free report").
 - `[General advice]` Write the current role as **result-first bullets**: who you serve, the problem, your method, proof you're allowed to share, and one link. Treat past roles as proof of transferable skill (Jasmin Alić, V51: "transferable skills").
 
+## "Open to work" and "Providing services"
+`[General advice]` Not covered in the videos. LinkedIn changes these features, so check the current options in your account.
+- **Open to work:** lets you signal you're job hunting. It usually offers two visibility levels: **all members** (adds the green #OpenToWork photo frame) or **recruiters only** (no public frame; LinkedIn says it tries to hide this from recruiters at your current company but can't guarantee it).
+  - Selling services? Prefer **recruiters only**, and keep "open to work" out of the headline and banner: buyers read it as "looking for a job," not "taking clients."
+- **Providing services:** a free services section on your profile where you list the services you offer, so people can find you in search and send you a request.
+  - Fill it in with the same wording as your positioning and offer. Only list services you actually deliver.
+- Using both is allowed. The profile's headline, banner and Featured should still serve **one** primary goal (see "Job and clients at the same time" in `foundations.md`).
+
 ## Creator mode
 `[General advice]` LinkedIn retired the separate "creator mode" switch in 2024 and gave its main features (Follow as the primary button, a profile link, topics) to all profiles. Check **Settings → Visibility** for "Follow" as the primary button if growth matters more to you than connections. None of the videos covered this.
 
