@@ -7,6 +7,12 @@ Fill in every `[BRACKET]` with **real** information. Leave proof slots empty rat
 - I am a [ROLE] that helps [ICP] achieve [RESULT]. *(Chris Donnelly)*
 - Get [RESULT] in [TIME FRAME] without [PAIN]. *(Matt Gray / Lara Acosta)*
 
+## Before you write: every CTA must already exist
+The headline, banner, About and Featured can only point to things that are live **today**.
+- Lead magnet not built yet? Build it first (`templates/lead-magnet.md`), or use a DM-keyword CTA until it exists: "DM me '[WORD]' for [resource/offer]". Send every reply by hand.
+- No offer page yet? Use "DM me '[WORD]'" or a booking link you actually have.
+- Once the asset exists, swap the CTA and add it to Featured.
+
 ## Headline (≤220 characters, max 2 lines)
 Write 3 options, one per formula, then pick by goal:
 

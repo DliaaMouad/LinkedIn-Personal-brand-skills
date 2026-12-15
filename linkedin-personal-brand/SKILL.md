@@ -27,6 +27,7 @@ Ask these in order. Wait for each answer and skip anything already answered:
 6. Do you have an offer yet? (what, who, price) Do you have an email list or newsletter?
 7. Hours per week you can give LinkedIn, honestly
 8. Paste your current headline and About, or your profile text, if you have one
+9. Give me 2 or 3 real stories: a client win, a mistake you learned from, and why you started. (Posts are built from these; never invent them.)
 
 ### Step 2: Diagnose the stage
 Use the diagnosis table in `references/growth-roadmap.md`. Quick version:
